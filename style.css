@@ -1,0 +1,97 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f4f9;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+/* Contenedor principal del formulario */
+.form-container {
+    background: #fff;
+    border: 2px solid #333;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 800px;
+    padding: 30px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+    font-size: 24px;
+    margin-bottom: 30px;
+    color: #333;
+    text-align: center;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: #333;
+    font-weight: bold;
+}
+
+input, select {
+    padding: 8px 12px;
+    border: 2px solid #333;
+    border-radius: 4px;
+    font-size: 14px;
+    outline: none;
+}
+
+input:focus, select:focus {
+    border-color: #0066cc;
+}
+
+.error-msg {
+    color: #d93025;
+    font-size: 12px;
+    margin-top: 5px;
+    min-height: 15px;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+button {
+    padding: 8px 20px;
+    border: 2px solid #333;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.btn-cancelar {
+    background-color: #fff;
+    color: #333;
+}
+
+.btn-guardar {
+    background-color: #f0f0f0;
+    color: #333;
+}
+
+button:hover {
+    background-color: #e0e0e0;
+}
